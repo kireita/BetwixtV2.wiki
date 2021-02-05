@@ -1,4 +1,4 @@
-The Ease type exposes the following members.
+The [Ease](https://github.com/kireita/BetwixtV2/wiki/Ease-Class) type exposes the following members.
 
 |Type|Name|Description|
 | ------------- |:-------------:|:-------------:|
