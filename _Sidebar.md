@@ -1,51 +1,152 @@
 Betwixt
 
-<details>
-  <summary><a href="https://www.w3schools.com/">Ease Class</a></summary>
+***
+<details><summary>Ease Class</summary><blockquote>
 
-  <details>
-    <summary><a href="https://www.w3schools.com/">Ease Fields</a></summary>
-  </details>
-  
-  <details>
-    <summary><a href="https://www.w3schools.com/">Ease Methods</a></summary>
-  </details>
+<details><summary> nest1 </summary><blockquote>
 
-</details>
+~~~
+a
+b
+c
+~~~
+</blockquote></details>
+<details><summary> nest3 </summary><blockquote>
+<details><summary> nest1 </summary><blockquote>
 
-<details>
-  <summary><a href="https://www.w3schools.com/">Ease.Generic Class</a></summary>
-</details>
+~~~
+a
+b
+c
+~~~
+</blockquote></details>
 
-<a href="https://www.w3schools.com/">EaseFunc Delegate</a>
+</blockquote></details>
 
-<details>
-  <summary><a href="https://www.w3schools.com/">IEase Interface</a></summary>
-</details>  
+<details><summary> nest2 </summary><blockquote>
 
-<a href="https://www.w3schools.com/">LerpFunc<**T**> Delegate</a>
+a
+b
+c
+</blockquote></details>
 
-<details>
-  <summary><a href="https://www.w3schools.com/">Tweener<**T**> Class</a></summary>
-</details> 
+~~~
+file1
+file2
+file3
+~~~
+</blockquote></details>
 
-<a href="https://www.w3schools.com/">Tweener<**T**>.OnEndHandler Delegate</a>
+<details><summary>Ease.Generic Class</summary><blockquote>
 
+<details><summary> nest1 </summary><blockquote>
 
-details > *:not(summary){
-  margin-left: 2em;
-}
-<details>
-  <summary>SomeObject</summary>
-  <details>
-    <summary>SomeObject</summary>
-    <details>
-      <summary>SomeObject</summary>
-      <div>someField: 1</div>
-      <div>someOther: "abc"</div>
-    </details>
-    <div>someField: 1</div>
-    <div>someOther: "abc"</div>
-  </details>
-  <div>someField: [1,2,3]  </div>
-</details>
+~~~
+a
+b
+c
+~~~
+</blockquote></details>
+<details><summary> nest3 </summary><blockquote>
+<details><summary> nest1 </summary><blockquote>
+
+~~~
+a
+b
+c
+~~~
+</blockquote></details>
+
+</blockquote></details>
+
+<details><summary> nest2 </summary><blockquote>
+
+a
+b
+c
+</blockquote></details>
+
+~~~
+file1
+file2
+file3
+~~~
+</blockquote></details>
+
+EaseFunc Delegate
+
+<details><summary>IEase Interface</summary><blockquote>
+
+<details><summary> nest1 </summary><blockquote>
+
+~~~
+a
+b
+c
+~~~
+</blockquote></details>
+<details><summary> nest3 </summary><blockquote>
+<details><summary> nest1 </summary><blockquote>
+
+~~~
+a
+b
+c
+~~~
+</blockquote></details>
+
+</blockquote></details>
+
+<details><summary> nest2 </summary><blockquote>
+
+a
+b
+c
+</blockquote></details>
+
+~~~
+file1
+file2
+file3
+~~~
+</blockquote></details>
+
+LerpFunc<_T_> Delegate 
+
+<details><summary>Tweener < t`> Class</summary><blockquote>
+
+<details><summary> nest1 </summary><blockquote>
+
+~~~
+a
+b
+c
+~~~
+</blockquote></details>
+<details><summary> nest3 </summary><blockquote>
+<details><summary> nest1 </summary><blockquote>
+
+~~~
+a
+b
+c
+~~~
+</blockquote></details>
+
+</blockquote></details>
+
+<details><summary> nest2 </summary><blockquote>
+
+a
+b
+c
+</blockquote></details>
+
+~~~
+file1
+file2
+file3
+~~~
+</blockquote></details>
+
+Tweener<_T_>.OnEndHandler Delegate 
