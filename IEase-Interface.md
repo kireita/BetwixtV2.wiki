@@ -1,1 +1,1 @@
-ads
+Interface that provides easy use of In, Out, and InOut easing that a standard ease "set" provides 
