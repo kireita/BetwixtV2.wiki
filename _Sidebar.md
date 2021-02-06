@@ -1,18 +1,15 @@
 # Betwixt
 
-<details><summary>Ease Class</summary><blockquote>
+<details><summary><b>Ease Class</summary><blockquote>
 
-<details><summary> nest1 </summary><blockquote>
-
-~~~
-a
-b
-c
-~~~
+<details><summary> Ease Fields</summary><blockquote>
+      <dl>
+         <dd>This stands for Hyper Text Transfer Protocol</dd>
+<dd>This stands for Hyper Text Transfer Protocol</dd>
+      </dl>
 </blockquote></details>
-<details><summary> nest3 </summary><blockquote>
+<details><summary> Ease Methods </summary><blockquote>
 <details><summary> nest1 </summary><blockquote>
-
 ~~~
 a
 b
@@ -24,17 +21,18 @@ c
 
 <details><summary> nest2 </summary><blockquote>
 
-a
-b
-c
+
 </blockquote></details>
 
 ~~~
-file1
-file2
-file3
+
 ~~~
 </blockquote></details>
+
+
+
+
+
 
 <details><summary>Ease.Generic Class</summary><blockquote>
 
@@ -71,6 +69,13 @@ file2
 file3
 ~~~
 </blockquote></details>
+
+
+
+
+
+
+
 
 EaseFunc Delegate
 
