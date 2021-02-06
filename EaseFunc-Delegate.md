@@ -1,6 +1,3 @@
-# EaseFunc Delegate 
-
-
 Generic class can be used for creating a full IEase set from one or two scale functions, and also provides helper functions for creating these other ease types 
 
 ## Syntax
