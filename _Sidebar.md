@@ -1,7 +1,8 @@
-<h4 align="center">Goals</h4>
-
-<ol start="4" >
-  <li>Buy Food</li>
-  <li>Enroll in College</li>
-  <li>Get a Degree</li>
-</ol>
+Betwixt
+<details>
+  <summary>See More</summary>
+<details>
+  <summary>See More</summary>
+  This text will be hidden if your browser supports it.
+</details>
+</details>
