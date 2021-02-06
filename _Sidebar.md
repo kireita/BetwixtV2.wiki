@@ -1,6 +1,5 @@
-Betwixt
+# Betwixt
 
-***
 <details><summary>Ease Class</summary><blockquote>
 
 <details><summary> nest1 </summary><blockquote>
