@@ -1,12 +1,6 @@
 Holder class namespace to store each ease type. 
 
 ## Inheritance Hierarchy
-System.Object
-> Betwixt.Ease
-
-**Namespace:** Betwixt
-
-**Assembly:** Betwixt (in Betwixt.dll) Version: 1.4.0.0 (1.0.0.0)
 
 ## Syntax
 ```C#
