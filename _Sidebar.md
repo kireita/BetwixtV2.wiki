@@ -32,6 +32,9 @@ Betwixt
 <a href="https://www.w3schools.com/">Tweener<**T**>.OnEndHandler Delegate</a>
 
 
+details > *:not(summary){
+  margin-left: 2em;
+}
 <details>
   <summary>SomeObject</summary>
   <details>
@@ -45,4 +48,4 @@ Betwixt
     <div>someOther: "abc"</div>
   </details>
   <div>someField: [1,2,3]  </div>
-</details
+</details>
