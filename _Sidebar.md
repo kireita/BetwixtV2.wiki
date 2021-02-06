@@ -1,7 +1,7 @@
 # Betwixt
 
 <details><summary><b>Ease Class</summary><blockquote>
-<details><summary> Ease Fields</summary><blockquote>
+<details><summary> Ease Fields</summary><blockquote>  
 
 Back  
 Bounce  
@@ -15,6 +15,7 @@ Quint
 Sine  
 </blockquote></details>
 <details><summary> Ease Methods </summary><blockquote>
+
 Linear 
 </blockquote></details>
 </blockquote></details>
@@ -23,7 +24,6 @@ Linear
 
 <details><summary><b>Ease.Generic Class </summary><blockquote>
 <details><summary> Generic Methods</summary><blockquote>
-  
 Create  
 CreateFromIn  
 CreateFromOut  
@@ -46,3 +46,43 @@ Out
 </blockquote></details>
 </blockquote></details>
 </blockquote></details>
+
+LerpFunc<_T_> Delegate
+
+<details><summary><b>Tweener< T> Class</summary><blockquote>
+<details><summary>Constructor </summary><blockquote>
+
+(T, T, Double, EaseFunc, LerpFunc<_T_>)  
+(T, T, Single, EaseFunc, LerpFunc<_T_>)  
+(T, T, TimeSpan, EaseFunc, LerpFunc<_T_>)  
+</blockquote></details>
+<details><summary>Methods </summary><blockquote>
+<details><summary>Reset</summary><blockquote>
+
+Reset()  
+Reset(T)  
+</blockquote></details>
+
+Reverse  
+Start  
+Stop  
+ToString
+<details><summary>Update </summary><blockquote>
+
+Update(Double)  
+Update(Single)  
+</blockquote></details>
+</blockquote></details>
+<details><summary>Properties </summary><blockquote>
+
+Running  
+Value 
+</blockquote></details>
+<details><summary>Events </summary><blockquote>
+OnEnd 
+</blockquote></details>
+</blockquote></details>
+</blockquote></details>
+</blockquote></details>
+
+Tweener<T__>.OnEndHandler Delegate
