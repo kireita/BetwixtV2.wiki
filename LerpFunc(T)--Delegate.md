@@ -1,1 +1,1 @@
-asdf
+Lerp function to designate how to interpolate between start and end
