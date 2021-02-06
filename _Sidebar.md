@@ -1,88 +1,84 @@
 # Betwixt
+<details><summary><b><a href="url">Ease Class</a></summary><blockquote>
+<details><summary><a href="url">Ease Fields</a></summary><blockquote>  
 
-<details><summary><b>Ease Class</summary><blockquote>
-<details><summary> Ease Fields</summary><blockquote>  
+<a href="url">Back</a>  
+<a href="url">Bounce</a>  
+<a href="url">Circ</a>  
+<a href="url">Cubic</a>  
+<a href="url">Elastic</a>  
+<a href="url">Expo</a>  
+<a href="url">Quad</a>  
+<a href="url">Quart</a>  
+<a href="url">Quint</a>  
+<a href="url">Sine</a>  
+</blockquote></details>
+<details><summary><a href="url">Ease Methods</a></summary><blockquote>
+<a href="url">Linear</a>  
+</blockquote></details>
+</blockquote></details>
+</blockquote></details>
+</blockquote></details>
+<details><summary><b><a href="url">Ease.Generic Class</a></summary><blockquote>
+<details><summary><a href="url">Generic Methods</a></summary><blockquote>
 
-Back  
-Bounce  
-Circ  
-Cubic  
-Elastic  
-Expo  
-Quad  
-Quart  
-Quint  
-Sine  
+<a href="url">Create</a>  
+<a href="url">CreateFromIn</a>  
+<a href="url">CreateFromOut</a>  
+<a href="url">InOut</a>  
+<a href="url">Reverse</a>  
 </blockquote></details>
-<details><summary> Ease Methods </summary><blockquote>
+</blockquote></details>
+</blockquote></details>
+</blockquote></details>
+<a href="url">EaseFunc Delegate</a> 
+<br><br>
+<details><summary><b><a href="url">IEase Interface</a></summary><blockquote>
+<details><summary><a href="url">IEase Methods</a></summary><blockquote>
 
-Linear 
+<a href="url">In</a>  
+<a href="url">InOut</a>  
+<a href="url">Out</a>
 </blockquote></details>
 </blockquote></details>
 </blockquote></details>
 </blockquote></details>
+<a href="url">LerpFunc< T> Delegate</a>  
+<br><br>
+<details><summary><b><a href="url">Tweener< T> Class</a></summary><blockquote>
+<details><summary><a href="url">Constructor</a></summary><blockquote>
 
-<details><summary><b>Ease.Generic Class </summary><blockquote>
-<details><summary> Generic Methods</summary><blockquote>
-Create  
-CreateFromIn  
-CreateFromOut  
-InOut  
-Reverse  
+<a href="url">(T, T, Double, EaseFunc, LerpFunc<_T_>)</a>  
+<a href="url">(T, T, Single, EaseFunc, LerpFunc<_T_>)</a>  
+<a href="url">(T, T, TimeSpan, EaseFunc, LerpFunc<_T_>)</a>  
 </blockquote></details>
-</blockquote></details>
-</blockquote></details>
-</blockquote></details>
+<details><summary><a href="url">Methods </a></summary><blockquote>
+<details><summary><a href="url">Reset</a></summary><blockquote>  
 
-EaseFunc Delegate
-
-<details><summary><b>IEase Interface </summary><blockquote>
-<details><summary>IEase Methods </summary><blockquote>
-  
-In  
-InOut  
-Out
-</blockquote></details>
-</blockquote></details>
-</blockquote></details>
-</blockquote></details>
-
-LerpFunc<_T_> Delegate
-
-<details><summary><b>Tweener< T> Class</summary><blockquote>
-<details><summary>Constructor </summary><blockquote>
-
-(T, T, Double, EaseFunc, LerpFunc<_T_>)  
-(T, T, Single, EaseFunc, LerpFunc<_T_>)  
-(T, T, TimeSpan, EaseFunc, LerpFunc<_T_>)  
-</blockquote></details>
-<details><summary>Methods </summary><blockquote>
-<details><summary>Reset</summary><blockquote>
-
-Reset()  
-Reset(T)  
+<a href="url">Reset()</a>  
+<a href="url">Reset(T)</a>  
 </blockquote></details>
 
-Reverse  
-Start  
-Stop  
-ToString
-<details><summary>Update </summary><blockquote>
+<a href="url">Reverse</a>  
+<a href="url">Start</a>  
+<a href="url">Stop</a>  
+<a href="url">ToString</a>
+<details><summary><a href="url">Update</a></summary><blockquote>
 
-Update(Double)  
-Update(Single)  
+<a href="url">Update(Double)</a>  
+<a href="url">Update(Single)</a>  
 </blockquote></details>
 </blockquote></details>
-<details><summary>Properties </summary><blockquote>
+<details><summary><a href="url">Properties</a></summary><blockquote>
 
-Running  
-Value 
+<a href="url">Running</a>  
+<a href="url">Value</a>  
 </blockquote></details>
-<details><summary>Events </summary><blockquote>
-OnEnd 
+<details><summary><a href="url">Events</a></summary><blockquote>
+<a href="url">OnEnd</a>  
 </blockquote></details>
 </blockquote></details>
 </blockquote></details>
 </blockquote></details>
 
-Tweener<T__>.OnEndHandler Delegate
+<a href="url">Tweener<_T_>.OnEndHandler Delegate</a>  
