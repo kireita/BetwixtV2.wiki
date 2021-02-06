@@ -1,7 +1,5 @@
 Holder class namespace to store each ease type. 
 
-## Inheritance Hierarchy
-
 ## Syntax
 ```C#
 public static class Ease
