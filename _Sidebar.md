@@ -1,16 +1,7 @@
-[Betwixt](https://github.com/kireita/BetwixtV2/wiki/-Betwixt-Namespace/_edit)  
-&nbsp;&nbsp;&nbsp;&nbsp;[Ease Class](https://github.com/kireita/BetwixtV2/wiki/-Betwixt-Namespace/_edit)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Ease Fields](https://github.com/kireita/BetwixtV2/wiki/-Betwixt-Namespace/_edit)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Back Field](https://github.com/kireita/BetwixtV2/wiki/-Betwixt-Namespace/_edit)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Bounce Field](https://github.com/kireita/BetwixtV2/wiki/-Betwixt-Namespace/_edit)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Circ Field](https://github.com/kireita/BetwixtV2/wiki/-Betwixt-Namespace/_edit)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Cubic Field](https://github.com/kireita/BetwixtV2/wiki/-Betwixt-Namespace/_edit)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Elastic Field](https://github.com/kireita/BetwixtV2/wiki/-Betwixt-Namespace/_edit)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Expo Field](https://github.com/kireita/BetwixtV2/wiki/-Betwixt-Namespace/_edit)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Quad Field](https://github.com/kireita/BetwixtV2/wiki/-Betwixt-Namespace/_edit)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Quart Field](https://github.com/kireita/BetwixtV2/wiki/-Betwixt-Namespace/_edit)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Quint Field](https://github.com/kireita/BetwixtV2/wiki/-Betwixt-Namespace/_edit)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Sine Field](https://github.com/kireita/BetwixtV2/wiki/-Betwixt-Namespace/_edit)   
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Ease Methods](https://github.com/kireita/BetwixtV2/wiki/-Betwixt-Namespace/_edit)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Linear Method](https://github.com/kireita/BetwixtV2/wiki/-Betwixt-Namespace/_edit)  
-&nbsp;&nbsp;&nbsp;&nbsp;[Ease.Generic Class]()  
+<h4 align="center">Goals</h4>
+
+<ol start="4" >
+  <li>Buy Food</li>
+  <li>Enroll in College</li>
+  <li>Get a Degree</li>
+</ol>
