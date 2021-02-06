@@ -5,5 +5,5 @@
 public static readonly IEase Bounce
 ```
 
-Field Value
+**Field Value**  
 Type: [IEase](c)
