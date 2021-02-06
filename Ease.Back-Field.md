@@ -5,5 +5,5 @@
 public static readonly IEase Back
 ```
 
-Field Value
+**Field Value**  
 Type: [IEase](x)
