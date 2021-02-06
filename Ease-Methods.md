@@ -1,4 +1,4 @@
-The Ease type exposes the following members.
+The [Ease ](xxx) type exposes the following members.
 
 ## Methods
    |Type|Name| Description |
