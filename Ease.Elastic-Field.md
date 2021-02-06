@@ -5,5 +5,5 @@
 public static readonly IEase Elastic
 ```
 
-**Field Value**
+**Field Value**  
 Type: [IEase](xxx)
